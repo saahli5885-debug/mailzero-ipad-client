@@ -23,9 +23,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Build
         env:
           VITE_GOOGLE_CLIENT_ID: 118001512919-j9lfg4avl1ivrr143bqbhajiri0i8fpu.apps.googleusercontent.com
