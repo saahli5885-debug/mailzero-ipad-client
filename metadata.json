@@ -1,0 +1,6 @@
+{
+  "name": "Почта Zero — iPadOS Gmail PWA",
+  "description": "Быстрый почтовый PWA-клиент для iPadOS с трёхколоночным интерфейсом, тёмной и светлой темами, ИИ-саммари и мгновенным переключением Демо/Live режимов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
